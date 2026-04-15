@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-bg: #f8fafc;
+  --color-sidebar: #0f172a;
+  --color-panel: #ffffff;
+  --color-primary: #2563eb;
+  --color-accent: #3b82f6;
+  --color-text-main: #1e293b;
+  --color-text-sub: #64748b;
+  --color-border: #e2e8f0;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text-main font-sans antialiased;
+  }
+}
+
+/* Custom styles from theme */
+.status-pill {
+  @apply px-2 py-0.5 rounded-full text-[10px] font-medium uppercase tracking-wider;
+}
+
+.status-active {
+  @apply bg-emerald-50 text-emerald-600 border border-emerald-100;
+}
+
+.status-blocked {
+  @apply bg-red-50 text-red-600 border border-red-100;
+}
+
+.log-item {
+  @apply relative pl-4 border-l-2 border-border pb-4 last:pb-0;
+}
+
+.log-item::before {
+  content: '';
+  @apply absolute -left-[5px] top-0 w-2 h-2 rounded-full bg-border;
+}
+
+.log-item-alert::before {
+  @apply bg-danger;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "GLA UNIVERSITY",
+  "description": "A comprehensive university management system with advanced Role-Based Access Control (RBAC) and a dynamic Policy Engine to manage students, staff, and institutional policies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
