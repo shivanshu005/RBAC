@@ -1,20 +1,82 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+🔐 RBAC + Policy Engine
 
-# Run and deploy your AI Studio app
+This project is a basic implementation of **Role-Based Access Control (RBAC)** with a simple policy system.
+It controls what actions a user can perform based on their assigned role.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/9fea8a40-5894-4bbe-8495-db81bf8cc123
+📌 Overview
 
-## Run Locally
+In many applications, different users should have different levels of access.
+This project demonstrates how roles like **Admin, Manager, and User** can be used to restrict or allow actions.
 
-**Prerequisites:**  Node.js
+---
 
+ ⚙️ Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+* Role-based access control (Admin, Manager, User)
+* Policy-based permission checking
+* Separate API routes for modular design
+* Simple and easy-to-understand backend
+
+---
+
+🛠️ Tech Stack
+
+* Node.js
+* Express.js
+* TypeScript
+
+---
+ 📂 Project Structure
+
+```
+src/
+ ├── routes/
+ │    ├── auth.ts
+ │    ├── users.ts
+ │    ├── students.ts
+ │    ├── policies.ts
+ │
+ ├── rbac.ts
+ ├── policy.ts
+ ├── server.ts
+```
+
+---
+
+ 🚀 How to Run
+
+1. Clone the repository:
+
+```
+git clone https://github.com/shivanshu005/RBAC.git
+cd RBAC
+```
+
+2. Install dependencies:
+
+```
+npm install
+```
+
+3. Run the project:
+
+```
+npm run dev
+```
+
+---
+## 📌 Future Improvements
+
+* Add database (MongoDB/MySQL)
+* Implement JWT authentication
+* Build frontend UI
+* Add more advanced policies
+
+---
+
+## 👨‍💻 Author
+
+Shivanshu Goyal
+
