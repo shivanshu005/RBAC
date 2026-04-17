@@ -76,7 +76,3 @@ npm run dev
 
 ---
 
-## 👨‍💻 Author
-
-Shivanshu Goyal
-
